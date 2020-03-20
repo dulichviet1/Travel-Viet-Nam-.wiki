@@ -10,7 +10,7 @@ Lịch sử: Hội An có lịch sử hơn 2.000 năm và chịu ảnh hưởng 
 
 Hội An nổi tiếng ở nước ngoài kể từ Phố cổ Hội An được UNESCO công nhận là di sản vào năm 1999.
 
-Xem thêm >>> [https://github.com/dulichviet1/Travel-Viet-Nam-/wiki/Kinh-Nghi%E1%BB%87m-Du-L%E1%BB%8Bch-H%E1%BB%93-Ch%C3%AD-Minh-T%E1%BB%B1-T%C3%BAc-M%E1%BB%9Bi-Nh%E1%BA%A5t](kinh nghiệm du lịch Hồ Chí Minh tự túc mới nhất).
+Xem thêm >>> [https://github.com/dulichviet1/Travel-Viet-Nam-/wiki/Kinh-Nghi%E1%BB%87m-Du-L%E1%BB%8Bch-H%E1%BB%93-Ch%C3%AD-Minh-T%E1%BB%B1-T%C3%BAc-M%E1%BB%9Bi-Nh%E1%BA%A5t](kinh nghiệm du lịch Hồ Chí Minh tự túc mới nhất)
 
 **2. Thời gian tốt nhất để tham quan Hội An**
 
