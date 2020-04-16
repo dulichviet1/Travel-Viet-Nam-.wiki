@@ -1,6 +1,6 @@
 Hồ Chí Minh là thành phố của lễ kỷ niệm và là một trong những điểm du lịch hàng đầu tại Việt Nam. Nếu bạn đang có kế hoạch đến thăm Việt Nam, thì bạn nên làm cho mình nhận thức được những gì mong đợi từ thành phố trước khi bắt tay vào. Việt Nam là một quốc gia nhỏ rất đa dạng về các hoạt động văn hóa, sự kết hợp giữa hiện đại và cũ kỹ có thể làm say đắm các kế hoạch kỳ nghỉ của bạn. Để làm cho chuyến tham quan của bạn trở thành một trải nghiệm thú vị, hãy xem Hướng dẫn du lịch Hồ Chí Minh từ Holiday To East, một trong những chuyên gia du lịch có kinh nghiệm tại Việt Nam.
 
-Việt Nam đang chia sẻ biên giới với Trung Quốc ở phía bắc, Campuchia ở phía tây nam và Lào ở rìa phía tây bắc. Đến thăm Hồ Chí Minh là một người tuyệt đối phải làm điều gì đó trong danh sách mong muốn của bạn khi bạn lên kế hoạch du lịch đến Việt Nam. Sau chiến tranh, Sài Gòn được đặt tên là Thành phố Hồ Chí Minh, như một dấu hiệu tôn trọng người chiến đấu tự do nổi tiếng và người sáng lập của Việt Nam, Hồ Chí Minh.
+Việt Nam đang chia sẻ biên giới với Trung Quốc ở phía bắc, Campuchia ở phía tây nam và Lào ở rìa phía tây bắc. Đến thăm Hồ Chí Minh là một người tuyệt đối phải làm điều gì đó trong danh sách mong muốn của bạn khi bạn lên kế hoạch du lịch đến Việt Nam. Sau chiến tranh, Sài Gòn được đặt tên là Thành phố Hồ Chí Minh, như một dấu hiệu tôn trọng người chiến đấu tự do nổi tiếng và người sáng lập của Việt Nam, Hồ Chí Minh. Để chuyến du lịch Hồ Chí Minh thuận lợi thì quý khách có thể tham khảo thêm bài viết về [Kinh nghiệm du lịch Hồ Chí Minh](https://dulichviet.net.vn/dia-diem-du-lich/ho-chi-minh).
 
 Thành phố Hồ Chí Minh là hòn ngọc của Viễn Đông. Đó là bởi vì đó là một trung tâm thương mại với Hồng Kông và Bangkok. Nó không có những điểm tham quan cũ trong cửa hàng để bạn xem. Hôm nay, bạn sẽ thấy thành phố biến thành một thành phố hiện đại, hợp thời, đáp ứng mọi mong đợi của một khách du lịch. Bạn có thể tìm thấy một mức độ ảnh hưởng lớn của Trung Quốc và Mỹ trong văn hóa thành phố. Không có gì đáng ngạc nhiên khi Hồ Chí Minh đã có thể thu hút du khách từ khắp nơi trên thế giới.
 
@@ -72,7 +72,7 @@ Chuyến đi 6 ngày bao gồm Thành phố Hồ Chí Minh, Đồng bằng sông
 Nó là một gói thu nhỏ. Tuy nhiên, khách du lịch sẽ có cơ hội đến thăm tất cả các địa điểm nổi tiếng như chương trình cả ngày với giới hạn tiếp xúc tại mỗi địa điểm. Đó là lý tưởng cho du khách không có đủ thời gian rảnh rỗi.
 
 • Tham quan thành phố Hồ Chí Minh - Cả ngày:
-Nó không đủ để bao phủ thành phố tráng lệ trong một ngày. Tuy nhiên, bạn sẽ có một lịch trình chặt chẽ đến các địa điểm quan trọng, bắt đầu từ trung tâm thành phố lịch sử, đó là đường phố trước đây là đường phố Cat Catat, đi qua đường Đồng Khởi, Nhà hát Lớn, Tòa thị chính, Nhà thờ Đức Bà, Nhà thờ Thống nhất, Bưu điện trung tâm, Bảo tàng tàn dư chiến tranh và nhiều hơn nữa.
+Nó không đủ để bao phủ thành phố tráng lệ trong một ngày. Tuy nhiên, bạn sẽ có một lịch trình chặt chẽ đến các địa điểm quan trọng, bắt đầu từ trung tâm thành phố lịch sử, đó là đường phố trước đây là đường phố Cat Catat, đi qua đường Đồng Khởi, Nhà hát Lớn, Tòa thị chính, Nhà thờ Đức Bà, Nhà thờ Thống nhất, Bưu điện trung tâm, Bảo tàng tàn dư chiến tranh và nhiều hơn nữa. Trong quá trình du lịch Hồ Chí Minh bạn có thể truy cập [mạng internet fpt Hồ Chí Minh](https://internetvietnam.net/internet-tp-ho-chi-minh) để chia sẻ thông tin hình ảnh thu được. 
 
 • Địa đạo Củ Chi và tham quan thành phố - Cả ngày
 Chuyến tham quan đường hầm cả ngày cung cấp một chuyến thăm chi tiết đến Địa đạo Củ Chi và thăm Thành phố Hồ Chí Minh. Địa đạo Củ Chi có vai trò xuất sắc trong cuộc chiến tranh giải phóng, tạo điều kiện thuận lợi cho việc cung cấp người và đạn dược cho quân du kích Việt Cộng. Vị trí của đường hầm là 70 km về phía tây bắc của thành phố.
@@ -113,3 +113,7 @@ Thuốc chống muỗi, thuốc men và túi ngủ là cần thiết khi đi b�
 Hy vọng bạn tìm thấy hướng dẫn du lịch Hồ Chí Minh này hữu ích. Điều quan trọng là bạn chọn một nhà điều hành tour du lịch tốt, người có thể chăm sóc tất cả các yêu cầu du lịch của bạn. Nhà điều hành tour du lịch có thể cung cấp cho bạn các gói với giá cả hợp lý và thấy rằng gia đình bạn có một thời gian tuyệt vời khi đến thăm Việt Nam.
 
 Đăng nhập vào trang web của Holiday To East để biết thêm về đất nước hấp dẫn và các ưu đãi du lịch thú vị. Hãy chắc chắn rằng bạn đã hài lòng với thông tin trước khi đặt bất kỳ gói tour du lịch Việt Nam nào. Nó có thể là về chi phí của các gói du lịch, gói lý tưởng cho gia đình bạn, chỗ ở và thực phẩm, sắp xếp chuyến đi và các chuyến tham quan tùy thuộc vào yêu cầu của bạn.
+Một số website, mạng xã hội liên quan đến du lịch  Hồ Chí Minh bạn có thể tham khảo:
+[https://profile.hatena.ne.jp/dulichviet/](https://profile.hatena.ne.jp/dulichviet/)
+
+[http://ihubbub.com/wikitravel](http://ihubbub.com/wikitravel)
