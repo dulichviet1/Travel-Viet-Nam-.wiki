@@ -1,4 +1,4 @@
-Nằm ở Trung tâm Việt Nam, Hội An được coi là điểm đến không thể bỏ qua trong tất cả các kỳ nghỉ của Việt Nam từ các tour du lịch cổ điển của Việt Nam đến các kỳ nghỉ sang trọng, từ các chuyến đi gia đình đến kỳ nghỉ trăng mật. Vậy những lý do tại sao Hội An rất hấp dẫn, thời gian tốt nhất để ghé thăm, những cách để đến đó, xem gì, làm gì và ở lại Hội An ở đâu? Hãy cùng khám phá đầy đủ vẻ đẹp của Hội An với Du Lịch Việt!
+Nằm ở Trung tâm Việt Nam, Hội An được coi là điểm đến không thể bỏ qua trong tất cả các kỳ nghỉ của Việt Nam từ các tour du lịch cổ điển của Việt Nam đến các kỳ nghỉ sang trọng, từ các chuyến đi gia đình đến kỳ nghỉ trăng mật. Vậy những lý do tại sao Hội An rất hấp dẫn, thời gian tốt nhất để ghé thăm, những cách để đến đó, xem gì, làm gì và ở lại Hội An ở đâu? Hãy cùng khám phá đầy đủ vẻ đẹp của Hội An với Du Lịch Việt! Để chuyến du lịch Hội An thuận lợi thì quý khách có thể tham khảo thêm bài viết về [kinh nghiệm du lịch Hội An](https://dulichviet.net.vn/dia-diem-du-lich/hoi-an).
 
 **1. Thông tin chung về Hội An**
 
@@ -10,7 +10,7 @@ Lịch sử: Hội An có lịch sử hơn 2.000 năm và chịu ảnh hưởng 
 
 Hội An nổi tiếng ở nước ngoài kể từ Phố cổ Hội An được UNESCO công nhận là di sản vào năm 1999.
 
-Xem thêm >>> [https://github.com/dulichviet1/Travel-Viet-Nam-/wiki/Kinh-Nghi%E1%BB%87m-Du-L%E1%BB%8Bch-H%E1%BB%93-Ch%C3%AD-Minh-T%E1%BB%B1-T%C3%BAc-M%E1%BB%9Bi-Nh%E1%BA%A5t](kinh nghiệm du lịch Hồ Chí Minh tự túc mới nhất)
+Xem thêm >>> [Kinh Nghiệm Du Lịch Cố Đô Huế](https://github.com/dulichviet1/Travel-Viet-Nam-/wiki/Kinh-Nghi%E1%BB%87m-Du-L%E1%BB%8Bch-C%E1%BB%91-%C4%90%C3%B4-Hu%E1%BA%BF-T%E1%BB%B1-T%C3%BAc-M%E1%BB%9Bi-Nh%E1%BA%A5t.)
 
 **2. Thời gian tốt nhất để tham quan Hội An**
 
@@ -53,7 +53,7 @@ Những điều nên làm ở Phố cổ Hội An: bạn nên đi bộ hoặc đ
 
 ![thánh địa mỹ sơn](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/My_Son_BCD.JPG/1024px-My_Son_BCD.JPG)
 
-Nếu bạn muốn nghiên cứu lịch sử Việt Nam, bạn có thể cân nhắc đến thăm thánh địa Mỹ Sơn - cố đô của người Chăm trong quá khứ. Nó cách Hội An khoảng 30km và cách Đà Nẵng 60km. Sau khi tham quan tàn tích của Mỹ Sơn, bạn sẽ được thưởng thức chương trình ca nhạc Chàm, đặc biệt là Apsara Dance.
+Nếu bạn muốn nghiên cứu lịch sử Việt Nam, bạn có thể cân nhắc đến thăm thánh địa Mỹ Sơn - cố đô của người Chăm trong quá khứ. Nó cách Hội An khoảng 30km và cách Đà Nẵng 60km. Sau khi tham quan tàn tích của Mỹ Sơn, bạn sẽ được thưởng thức chương trình ca nhạc Chàm, đặc biệt là Apsara Dance. Trong quá trình du lịch Hội An bạn có thể truy cập [mạng internet fpt Hội An](https://internetvietnam.net/dang-ky-lap-dat-internet-fpt-hoi-an-quang-nam.html) để chia sẻ thông tin hình ảnh thu được. 
 
 **4.3. Bãi biển Cửa Đại**
 
@@ -77,3 +77,7 @@ Nếu có nhiều thời gian hơn, bạn có thể ghé thăm làng mộc Kim B
 
 Hội An là một điểm đến tuyệt đẹp cho cả khách du lịch trong và ngoài nước, vì vậy bạn có nhiều sự lựa chọn về khách sạn từ bình dân đến sang trọng. Tuy nhiên, có 2 lựa chọn khác nhau để ở lại Hội An. Có người thích ở tại Phố cổ Hội An vì họ thích mua sắm, ngắm đèn lồng vào ban đêm, tận hưởng những khoảnh khắc yên bình của phố cổ. Những người khác muốn ở tại khách sạn hoặc khu nghỉ mát gần bãi biển (Bãi biển Cửa Đại). Nhưng các khách sạn nằm gần bãi biển thường đắt hơn các khách sạn trong khu phố cổ. Vì vậy, vui lòng kiểm tra vị trí của khách sạn của bạn trước khi bạn ghé thăm thành phố xinh đẹp này.
 
+Một số website, mạng xã hội liên quan đến du lịch  Hội An bạn có thể tham khảo:
+[https://www.hogarmania.com/comunidad/usuarios/wikitravel/](https://www.hogarmania.com/comunidad/usuarios/wikitravel/)
+
+[https://p.mobile9.com/wikitravel/](https://p.mobile9.com/wikitravel/)
