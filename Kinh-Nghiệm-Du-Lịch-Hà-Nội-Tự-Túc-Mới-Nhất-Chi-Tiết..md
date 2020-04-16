@@ -1,4 +1,4 @@
-Là trái tim và là thủ đô của Việt Nam, Hà Nội chắc chắn là điểm đến không thể bỏ qua cho tất cả khách du lịch kể cả khách du lịch trong và ngoài nước. Để giúp khách du lịch có cái nhìn toàn cảnh về thành phố, Du Lịch Việt xin chia sẻ danh sách hướng dẫn du lịch Hà Nội bao gồm thời gian tốt nhất để tham quan, cách đến đó, phương tiện giao thông của Hà Nội, những điểm tham quan tốt nhất để làm, những điều tốt nhất để làm và những nơi tốt nhất để ở lại
+Là trái tim và là thủ đô của Việt Nam, Hà Nội chắc chắn là điểm đến không thể bỏ qua cho tất cả khách du lịch kể cả khách du lịch trong và ngoài nước. Để giúp khách du lịch có cái nhìn toàn cảnh về thành phố, Du Lịch Việt xin chia sẻ danh sách hướng dẫn du lịch Hà Nội bao gồm thời gian tốt nhất để tham quan, cách đến đó, phương tiện giao thông của Hà Nội, những điểm tham quan tốt nhất để làm, những điều tốt nhất để làm và những nơi tốt nhất để ở lại. Để chuyến du lịch Hà Nội thuận lợi thì quý khách có thể tham khảo thêm bài viết về [Kinh nghiệm du lịch Hà Nội](https://dulichviet.net.vn/dia-diem-du-lich/ha-noi).
 
 **1. Tổng quan về Hà Nội:**
 
@@ -15,6 +15,8 @@ Hà Nội là một thành phố xinh đẹp mà bạn có thể ghé thăm mọ
 Mùa xuân (tháng 2 - 4): thời tiết Hà Nội rất ẩm ướt và mưa phùn vào mùa xuân. Nhiệt độ trung bình thường là 18 độ. Vì vậy, thời tiết rất thích hợp cho cây phát triển và hoa nở. Đặc biệt, mùa xuân cũng là thời điểm cho nhiều lễ hội truyền thống bao gồm Tết Nguyên đán hay Lễ hội năm mới - lễ hội lớn nhất và quan trọng nhất của người Việt. Do đó, mùa xuân được coi là thời điểm tốt để ghé thăm Hà Nội.
 
 Mùa hè (tháng 5 - 8): Vào mùa hè, Hà Nội rất nóng với nhiệt độ trung bình 30 - 37 độ (và đã tăng lên trong những năm gần đây). Tháng 7 là tháng nóng nhất trong năm với nhiệt độ 36 - 40 độ. Cùng với sức nóng là mưa lớn, không phải tất cả thời gian nhưng trong một thời gian dài, có thể là cả ngày. Vì vậy, nhiều người không thích đến thăm Hà Nội cũng như miền Bắc Việt Nam vào mùa hè. Tuy nhiên, ngày vào mùa hè dài hơn mùa đông nên bạn sẽ có nhiều thời gian khám phá Hà Nội như ngắm Tai Chi vào buổi sáng, chụp ảnh hoàng hôn trên Hồ Tây, v.v. Ngoài ra, dịch vụ du lịch vào Mùa hè còn rẻ hơn những người khác vì đây là một mùa thấp điểm. Vì vậy, nếu bạn muốn tránh khách du lịch đông đúc hoặc nếu bạn bị giới hạn về ngân sách của mình, Mùa hè là thời điểm tốt để ghé thăm Hà Nội cho bạn.
+
+Xem thêm >>>[Kinh nghiệm du lịch Hội AN](https://github.com/dulichviet1/Travel-Viet-Nam-/wiki/Kinh-Nghi%E1%BB%87m-Du-L%E1%BB%8Bch-Ph%E1%BB%91-C%E1%BB%95-H%E1%BB%99i-An-T%E1%BB%B1-T%C3%BAc-M%E1%BB%9Bi-Nh%E1%BA%A5t.)
 
 Mùa thu (tháng 9 - 11): Có thể nói, mùa thu là thời điểm tốt nhất để du khách ghé thăm Hà Nội. Thời tiết Hà Nội vào mùa thu mát mẻ, ấm áp và khô ráo, không quá nóng như Mùa hè và quá lạnh như Mùa đông với nhiệt độ trung bình 25 độ. Phong cảnh và không khí của Hà Nội vào mùa thu cũng đẹp và lãng mạn, trở thành chủ đề phổ biến cho nhiều bài hát và bài thơ nổi tiếng. Thật may mắn nếu bạn có thể ghé thăm Hà Nội vào mùa thu.
 
@@ -110,7 +112,8 @@ Dậy sớm để chứng kiến ​​người Việt Nam tập Tai Chi là m�
 
 Có rất nhiều hiện vật lịch sử tráng lệ xung quanh hồ Hoàn Kiếm, trong đó nơi linh thiêng và lộng lẫy nhất sẽ phải là đền Ngọc Sơn. Đó là một trong những điểm nổi bật nhất trong bất kỳ tour du lịch thành phố Hà Nội nào không nên bỏ qua.
 
-Ngôi chùa được xây dựng để thờ tướng Trần Hưng Đạo, Bác sĩ La To và Học giả Văn Xương. Có nhiều câu chuyện đằng sau những biểu tượng được viết trên một số cổng mà ngôi đền bao gồm. Bạn chắc chắn muốn nghe về họ từ hướng dẫn viên du lịch giàu kinh nghiệm của chúng tôi, người sẽ cung cấp cho bạn kiến ​​thức chuyên sâu về văn hóa và lịch sử.
+Ngôi chùa được xây dựng để thờ tướng Trần Hưng Đạo, Bác sĩ La To và Học giả Văn Xương. Có nhiều câu chuyện đằng sau những biểu tượng được viết trên một số cổng mà ngôi đền bao gồm. Bạn chắc chắn muốn nghe về họ từ hướng dẫn viên du lịch giàu kinh nghiệm của chúng tôi, người sẽ cung cấp cho bạn kiến ​​thức chuyên sâu về văn hóa và lịch sử. Trong quá trình du lịch Hà Nội bạn có thể truy cập [mạng internet fpt Hà Nội](https://internetvietnam.net/internet-ha-noi) để chia sẻ thông tin hình ảnh thu được. 
+
 
 **Chùa Một Cột**
 
@@ -174,3 +177,6 @@ Khám phá ẩm thực đường phố là một trong những phần thú vị 
 Tham gia một tour du lịch bên ngoài Hà Nội đến những nơi xung quanh là một ý tưởng tuyệt vời nếu bạn muốn ra khỏi thành phố nhộn nhịp này trong một hoặc hai ngày. Đắm mình trong thiên nhiên tuyệt vời với những cánh đồng lúa, làng mạc, dòng sông và ăn trưa trong một ngôi nhà nông dân địa phương. Nó được đảm bảo rằng bạn sẽ có một trải nghiệm hoàn toàn mới. Dưới đây là những gợi ý về tour du lịch Hà Nội xung quanh để bạn xem xét.
 
 Ngoài ra du lịch Hà Nội còn nhiều điều kỳ thú khác đang chờ quý khách đến khám phá.
+Một số website, mạng xã hội liên quan đến du lịch Hà Nội bạn có thể tham khảo:
+[https://ask.fm/internetvietnam](https://ask.fm/internetvietnam)
+[http://follr.me/dulichviet](http://follr.me/dulichviet)
